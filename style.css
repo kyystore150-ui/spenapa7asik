@@ -1,0 +1,209 @@
+* {
+    text-decoration: none;
+    margin: 0;
+    padding: 0px;
+}
+
+body {
+    margin: 0px;
+    padding: 0px;
+    font-family: 'comic sans ms';
+}
+
+.wrapper {
+    width: 1100px;
+    margin: auto;
+    position: relative;
+}
+
+.logo a {
+    font-size: 50px;
+    font-weight: bold;
+    float: left;
+    font-family: courier;
+    color: #37353E;
+}
+
+.menu {
+    float: right;
+    margin-left: 100%;
+}
+
+nav {
+    width: 100%;
+    margin: auto;
+    display: flex;
+    line-height: 80px;
+    position: sticky;
+    position: -webkit-sticky;
+    top: 0;
+    background: #11ca1ad3;
+    z-index: 2;
+    border:2px solid #084e01
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+nav ul li {
+    float: left;
+}
+
+nav ul li a {
+    color: black;
+    font-weight: bold;
+    text-align: center;
+    padding: 0px 16px 0px 16px;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+section {
+    margin: auto;
+    display: flex;
+    margin-bottom: 0px;
+}
+
+.kolom {
+    margin-top: 50px;
+    margin-left: 10px;
+}
+
+.kolom .deeskripsi {
+    font-size: 20px;
+    font-weight: bold;
+    font-family: 'comic sans ms';
+    color: #37353E;
+}
+
+h2 {
+    font-family: 'comic sans ms';
+    font-weight: 800;
+    font-size: 45px;
+    margin-bottom: 20px;
+    color: #37353E;
+    width: 100%;
+    line-height: 50px;
+}
+
+.rawrr {
+    margin-top: 50px;
+    margin-left: 40px;
+}
+
+.biodata {
+    margin-top: 40px;
+}
+
+.struktur {
+    margin-top: 40px;
+}
+
+.daftar {
+    margin: 50px;
+    margin-top: 30px;
+}
+
+.hehehe {
+    margin: 5px;
+    width: auto;
+    margin-top: 50px;
+}
+
+.uuuaaa {
+    margin: 40px;
+    margin-top: 50px;
+}
+
+.aaaaaa {
+    margin-top: 40px;
+
+}
+
+.rifqi {
+    width: 1200px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 50px;
+}
+
+.logospenapa {
+    margin: 19px;
+    margin-top: 20px;
+    margin-bottom: -15px;
+}
+
+@media screen and (max-width: 991.98px) {
+    .wrapper {
+        width: 90%;
+    }
+}
+
+.logo a {
+    margin: auto;
+    line-height: 60px;
+}
+
+nav .menu {
+    width: 100%;
+    margin: 0;
+}
+
+nav .menu ul {
+    line-height: 50px;
+}
+
+nav .menu ul li {
+    display: inline-block;
+    float: none;
+}
+
+section {
+    display: block;
+}
+
+section img {
+    display: block;
+}
+
+.rawrr {
+    width: 50%;
+}
+
+.uuuaaa {
+    width: 50%;
+}
+
+.aaaaaa {
+    width: 50%;
+}
+
+.rawrrr {
+    margin-top: 75px;
+}
+
+.rawrrrr {
+    margin-top: 75px;
+}
+
+.rawrrrrr {
+    margin-top: 75px;
+}
+
+.rawrrrrrr {
+    margin-top: 75px;
+}
+
+.rawrrrrrrr {
+    margin-top: 75px;
+}
+
+.rawrrrrrrrr {
+    margin-top: 75px;
+}
